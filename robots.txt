@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Sitemap: https://galaxy00072000-beep.github.io/sitemap.xml
 Sitemap: https://galaxy00072000-beep.github.io/subaktour/sitemap.xml
